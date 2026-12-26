@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title> Web Development </title>
+        <style type="text/css">
+            .yellow{
+                width:400px;
+                height:400px;
+                background:goldenrod ;
+                position:relative;
+                margin-top:5px;
+            }
+            #red{
+                width:50px;
+                height:50px;
+                background-color:rgb(240, 50, 123);
+                position:absolute;
+                top:0px;
+                left:0px;
+                
+
+              
+
+            }
+        </style>
+    </head>
+    <body>
+           <!-- Animation Using JavaScript
+         -->
+         <button onclick="move()" > Click me</button>
+         <div class="yellow">
+            <div id="red"></div>
+         </div>  
+         
+    </body>
+    <script type="text/JavaScript">
+      function  move() {
+        var redElem = document.getElementById('red'); //object 
+        var poe = 0;  //position of element
+        var anim = setInterval(animate, 5) //1000millisec=1sec
+        function animate() {
+            if(poe == 350){ // yellow =400px ,red= 50px  =400-50 =350 px 
+                    clearInterval(anim);
+            }
+            else{
+                  poe++;
+                  redElem.style.top = poe + "px";            
+                  redElem.style.left = poe + "px";    
+            }        
+        }
+                 
+      }
+
+    </script>
+</html>

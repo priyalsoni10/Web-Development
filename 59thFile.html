@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <body>
+           <!-- Try-catch-throw statement:
+        1.Try-catch block can only handle the predefined error ,syntax error and any other run time error
+        2.In order to handle user defined error throw is used which is triggered on the basis of any condition
+        syntax:
+        try{if (<condition>){
+             throw   }
+        }catch (<error_variable>){
+            // use err here 
+            } -->
+           
+     Please enter a number between 5 and 10 
+     <input type = "text" name = "" id = "num"/> <br/> <!-- num input box ka object reference h -->
+     <button onclick="test()"> Click me  </button>
+     <h1 id = "res">
+ </h1>
+ </body>
+ <script type="text/javascript">
+         var num = document.getElementById('num');
+         function test(){
+             // alert(num.value);
+             var data = num.value;
+             // document.write(data)
+     
+             try{
+                     if (isNaN(data)){
+                             throw " This is not a number "; // extreme throw
+     
+                 }   else{
+                         if(data < 5 || data > 10){
+                             throw " Number is out of range ";
+                       } else{
+                             throw "It is valid number: " + data;
+                             // document.getElementById("res").innerText = "Valid number: " + data;
+                    }}
+            }catch(errMessage){
+                    document.getElementById("res").innerText = errMessage;
+             }
+          }  
+    
+   </script>  
+</html>

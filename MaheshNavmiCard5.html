@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🌼 जय महेश - Mahesh Navami 🌼</title>
+  <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0; padding: 0;
+      font-family: 'Satisfy', cursive;
+      background: linear-gradient(-45deg, #f9d976, #f39f86, #f9d976, #f39f86);
+      background-size: 400% 400%;
+      animation: bgFlow 20s ease infinite;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgFlow {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    @keyframes cardBgCycle {
+      0% { background-color: #fff8dc; }
+      25% { background-color: #ffd700; }
+      50% { background-color: #ffcc80; }
+      75% { background-color: #f4a460; }
+      100% { background-color: #fff8dc; }
+    }
+
+    .card {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 30px 40px;
+      border-radius: 20px;
+      animation: cardBgCycle 15s linear infinite;
+      text-align: center;
+      border: 10px solid;
+      border-image: linear-gradient(45deg, #ff0000, #ffd700) 1;
+      box-shadow: 0 0 30px rgba(255, 140, 0, 0.8);
+      position: relative;
+      background-color: #fff8dc;
+    }
+
+    .header {
+      font-size: 3em;
+      color: #bf360c;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 6px #fff59d;
+      animation: textColorChange 5s linear infinite;
+    }
+
+    @keyframes textColorChange {
+      0%, 100% { color: maroon; }
+      33% { color: orange; }
+      66% { color: red; }
+    }
+
+    .quotes {
+      font-size: 1.4em;
+      background: #fff8e1cc;
+      border-radius: 12px;
+      box-shadow: inset 0 0 12px #ffcc80;
+      color: #e65100;
+      padding: 18px;
+      margin: 20px 0 40px 0;
+    }
+
+    .image-box {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .image-box div {
+      cursor: pointer;
+    }
+
+    .image-box img {
+      max-height: 240px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+    }
+
+    #messageBox {
+      display: none;
+      font-size: 24px;
+      color: red;
+      text-align: center;
+      margin-top: 20px;
+      animation: glow 1.5s infinite alternate;
+      font-weight: bold;
+    }
+
+    #maheshLine {
+      font-size: 20px;
+      color: maroon;
+      margin-top: 20px;
+      font-weight: bold;
+      text-align: center;
+      animation: textColorChange 7s linear infinite;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 10px red; }
+      100% { text-shadow: 0 0 20px orange; }
+    }
+
+    .footer {
+      font-size: 1.3em;
+      margin-top: 30px;
+      color: #6a1b1a;
+    }
+
+    .floating-flower {
+      position: absolute;
+      font-size: 24px;
+      animation: floatUp 6s linear infinite;
+      pointer-events: none;
+    }
+
+    .floating-flower:nth-child(1) { top: 10%; left: 15%; animation-delay: 0s; }
+    .floating-flower:nth-child(2) { top: 25%; left: 80%; animation-delay: 1.5s; }
+    .floating-flower:nth-child(3) { top: 50%; left: 30%; animation-delay: 3s; }
+    .floating-flower:nth-child(4) { top: 65%; left: 65%; animation-delay: 4.5s; }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-80px); opacity: 0; }
+    }
+
+    .flower-background {
+      position: fixed;
+      font-size: 24px;
+      animation: fall linear infinite;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Background Flowers -->
+<script>
+  for (let i = 0; i < 25; i++) {
+    const flower = document.createElement('div');
+    flower.className = 'flower-background';
+    flower.style.left = (Math.random() * 100) + 'vw';
+    flower.style.animationDuration = (5 + Math.random() * 5) + 's';
+    flower.innerHTML = Math.random() > 0.5 ? '🌸' : '🌺';
+    document.body.appendChild(flower);
+  }
+</script>
+
+<!-- Card -->
+<div class="card">
+  <!-- Floating Inside Flowers -->
+  <span class="floating-flower">🌸</span>
+  <span class="floating-flower">🌺</span>
+  <span class="floating-flower">🌼</span>
+  <span class="floating-flower">🌻</span>
+
+  <div class="header">🌼 जय महेश 🌼<br>🌺 महेश नवमी की शुभकामनाएँ 🌺</div>
+
+  <div class="quotes" id="quoteBox">
+    🌟 भगवान महेश के आशीर्वाद से जीवन में सुख, समृद्धि और शांति आए।
+  </div>
+
+  <div id="maheshLine">
+    "जिन पर कृपा रहती है ईश्वर की, जन्म वो इस कुल में पाते हैं — भगवान महेश के वंशज हैं हम, महेश्वरी कहलाते हैं... महेश्वरी कहलाते हैं।"
+  </div>
+
+  <!-- Image buttons for audio and video -->
+  <div class="image-box">
+    <div onclick="playMedia('audio')">
+      <img src="jai mahesh 1.jpg" alt="Audio" title="Click for Audio (Shivling)" />
+    </div>
+    <div onclick="playMedia('video')">
+      <img src="mahesh image.jpg" alt="Video" title="Click for Video (Mahesh)" />
+    </div>
+  </div>
+
+  <!-- Hidden media -->
+  <audio id="audioPlayer" controls style="display:none; margin-top:20px; width:100%;">
+    <source src="C:\Users\indu2\OneDrive\Documents\COLLAGE WORK\Full Stack Developer\Mahadev ki kripa se bne h maheshwari.m4a" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+
+  <video id="videoPlayer" controls style="display:none; margin-top:20px; max-width:100%; border-radius:12px;">
+    <source src="C:\Users\indu2\OneDrive\Documents\COLLAGE WORK\Full Stack Developer\Maheshwari  Katha.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <div id="messageBox">🙏 Happy Mahesh Navmi 🙏</div>
+
+  <div class="footer">🌺 मंगलमय महेश नवमी! 🌺</div>
+</div>
+
+<!-- Scripts -->
+<script>
+  const quotes = [
+    "🌟 भगवान महेश के आशीर्वाद से जीवन में सुख, समृद्धि और शांति आए।",
+    "🕉️ शिव जी की महिमा अनंत है, उनका नाम सदा हमारे दिलों में रहे।",
+    "🙏 महेश नवमी के पावन अवसर पर सभी को हार्दिक शुभकामनाएं।",
+    "🌸 फूलों की तरह जीवन महके, भगवान महेश की कृपा हमेशा बनी रहे।"
+  ];
+  let quoteIndex = 0;
+  const quoteBox = document.getElementById('quoteBox');
+  const messageBox = document.getElementById('messageBox');
+  const audioPlayer = document.getElementById('audioPlayer');
+  const videoPlayer = document.getElementById('videoPlayer');
+
+  // Rotate quotes every 5 seconds with fade effect
+  setInterval(() => {
+    quoteBox.style.opacity = 0;
+    setTimeout(() => {
+      quoteIndex = (quoteIndex + 1) % quotes.length;
+      quoteBox.textContent = quotes[quoteIndex];
+      quoteBox.style.opacity = 1;
+    }, 1000);
+  }, 5000);
+
+  // Voice message every 15 seconds
+  setInterval(() => {
+    const voiceText = "जिन पर कृपा रहती है ईश्वर की, जन्म वो इस कुल में पाते हैं — भगवान महेश के वंशज हैं हम, महेश्वरी कहलाते हैं... महेश्वरी कहलाते हैं।";
+    const utter = new SpeechSynthesisUtterance(voiceText);
+    utter.lang = "hi-IN";
+    speechSynthesis.speak(utter);
+  }, 15000);
+
+  // Play media and show message on image click
+  function playMedia(type) {
+    audioPlayer.pause();
+    videoPlayer.pause();
+    audioPlayer.style.display = 'none';
+    videoPlayer.style.display = 'none';
+    messageBox.style.display = 'block';
+    messageBox.textContent = "🙏 Happy Mahesh Navmi 🙏";
+
+    setTimeout(() => {
+      messageBox.style.display = 'none';
+    }, 4000);
+
+    if (type === 'audio') {
+      audioPlayer.style.display = 'block';
+      audioPlayer.play();
+    } else if (type === 'video') {
+      videoPlayer.style.display = 'block';
+      videoPlayer.play();
+    }
+  }
+</script>
+
+</body>
+</html>

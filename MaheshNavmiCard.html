@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mahesh Navmi Wishes</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #ffcc70, #ff6666);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      width: 400px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      overflow: hidden;
+      text-align: center;
+      padding-bottom: 20px;
+    }
+
+    .card img.logo {
+      width: 100px;
+      margin-top: 20px;
+    }
+
+    .card h1 {
+      color: #d32f2f;
+      font-size: 24px;
+      margin: 10px 20px;
+    }
+
+    .card p {
+      font-size: 16px;
+      color: #333;
+      padding: 0 20px;
+    }
+
+    .card img.footer-img {
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    .footer-text {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .date {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #666;
+    }
+
+    .blessing {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #00796b;
+      display: none;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    .show {
+      display: block;
+      opacity: 1;
+    }
+
+    .btn {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      background: #ff7043;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #e64a19;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <!-- Maheshwari Emblem -->
+  <img src="C:\Users\indu2\OneDrive\Documents\COLLAGE WORK\Full Stack Developer\jai mahesh 1.jpg" alt="Maheshwari Logo" class="logo">
+
+  <!-- Greeting -->
+  <h1>🌸 शुभ महेश नवमी 🌸</h1>
+  <p>
+    आप सभी को महेश नवमी की हार्दिक शुभकामनाएं।<br>
+    भगवान शिव और माता पार्वती की कृपा से<br>
+    आपका जीवन सेवा, त्याग और सदाचार से परिपूर्ण हो।
+  </p>
+
+  <!-- Date -->
+  <div class="date" id="date"></div>
+
+  <!-- Button -->
+  <button class="btn" onclick="showBlessing()">Show Blessings</button>
+  <div class="blessing" id="blessing">🔱 महादेव की कृपा सदा आप पर बनी रहे 🔱</div>
+
+  <!-- Painting -->
+  <img src="C:\Users\indu2\OneDrive\Documents\COLLAGE WORK\Full Stack Developer\mahesh image.jpg"  alt="Maheshwari Lineage" class="footer-img">
+
+  <!-- Footer -->
+  <div class="footer-text">~ जय माहेश्वरी समाज ~</div>
+</div>
+
+<!-- Audio Player (Autoplay when possible) -->
+<audio id="maheshAudio" autoplay loop>
+  <source src="C:\Users\indu2\OneDrive\Documents\COLLAGE WORK\Full Stack Developer\Mahadev ki kripa se bne h maheshwari.m4a" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  // Set current date
+  const today = new Date();
+  document.getElementById("date").innerText = "आज की तारीख: " + today.toLocaleDateString('hi-IN');
+
+  // Show blessings
+  function showBlessing() {
+    document.getElementById("blessing").classList.add("show");
+  }
+
+  // Ensure audio plays on user interaction if autoplay is blocked
+  window.addEventListener('click', function() {
+    const audio = document.getElementById('maheshAudio');
+    if (audio.paused) {
+      audio.play().catch(() => {});
+    }
+  });
+</script>
+
+</body>
+</html>

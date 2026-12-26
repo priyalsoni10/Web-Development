@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>जय महेश - Mahesh Navami</title>
+  <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Satisfy', cursive;
+      background: linear-gradient(120deg, #ffeb3b, #ff9800, #ff5722);
+      background-size: 400% 400%;
+      animation: gradientFlow 15s ease infinite;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .card {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 30px;
+      border-radius: 20px;
+      background: linear-gradient(145deg, #fff3e0, #ffe0b2);
+      box-shadow: 0 0 30px rgba(255, 102, 0, 0.7);
+      animation: pulse 3s infinite ease-in-out;
+      text-align: center;
+    }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 20px rgba(255, 87, 34, 0.5); }
+      50% { box-shadow: 0 0 40px rgba(255, 87, 34, 1); }
+    }
+
+    .header {
+      font-size: 3em;
+      color: #e65100;
+      text-shadow: 2px 2px 6px #fff176;
+      margin-bottom: 20px;
+    }
+
+    .wishes {
+      font-size: 1.5em;
+      background: #fffde7;
+      border-radius: 10px;
+      padding: 10px;
+      margin: 15px 0;
+      color: #d84315;
+      box-shadow: inset 0 0 10px #ffcc80;
+    }
+
+    .images img {
+      height: 250px;
+      border-radius: 15px;
+      margin: 15px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .images img:hover {
+      transform: scale(1.05);
+    }
+
+    audio, iframe {
+      margin-top: 25px;
+      width: 90%;
+      max-width: 700px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    iframe {
+      height: 315px;
+      border: none;
+    }
+
+    .footer {
+      font-size: 1.3em;
+      color: #bf360c;
+      margin-top: 20px;
+      text-shadow: 1px 1px #fff3e0;
+    }
+
+    .petal {
+      position: fixed;
+      top: -5%;
+      font-size: 1.5em;
+      user-select: none;
+      pointer-events: none;
+      animation: fall linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translate3d(var(--dx), 110vh, 0) rotate(var(--rot));
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Falling Petals -->
+  <div id="petal-container"></div>
+
+  <div class="card">
+    <div class="header">🌼 जय महेश 🌼<br>महेश नवमी की हार्दिक शुभकामनाएँ</div>
+
+    <div class="wishes">
+      🌸 भगवान महेश की कृपा आप पर सदैव बनी रहे 🌸
+    </div>
+
+    <div class="images">
+      <img src="jai mahesh 1.jpg" alt="Mahesh Image 1" />
+      <img src="mahesh image.jpg" alt="Mahesh Image 2" />
+    </div>
+
+    <audio controls autoplay loop>
+      <source src="https://docs.google.com/uc?export=open&id=YOUR_AUDIO_FILE_ID" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <iframe 
+      src="https://www.youtube.com/embed/YOUR_VIDEO_ID?autoplay=1&mute=1&loop=1&playlist=YOUR_VIDEO_ID"
+      allow="autoplay; encrypted-media" allowfullscreen>
+    </iframe>
+
+    <div class="footer">
+      ✨ सेवा • त्याग • सदाचार ✨<br>🙏 महेश्वरी समाज को कोटि-कोटि नमन 🙏
+    </div>
+  </div>
+
+  <script>
+    const container = document.getElementById('petal-container');
+    const COUNT = 40;
+    function createPetal() {
+      const petal = document.createElement('div');
+      petal.className = 'petal';
+      petal.textContent = '🌸';
+      petal.style.left = Math.random() * 100 + 'vw';
+      petal.style.setProperty('--dx', (Math.random() * 50 - 25) + 'vw');
+      petal.style.setProperty('--rot', (Math.random() * 360) + 'deg');
+      const duration = Math.random() * 10 + 8;
+      petal.style.animationDuration = duration + 's';
+      petal.style.animationDelay = -Math.random() * duration + 's';
+      container.appendChild(petal);
+    }
+    for (let i = 0; i < COUNT; i++) createPetal();
+  </script>
+
+</body>
+</html>

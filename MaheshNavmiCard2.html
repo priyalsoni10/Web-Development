@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mahesh Navami Card</title>
+  <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Satisfy', cursive;
+      background: linear-gradient(-45deg, #ff9800, #ffeb3b, #ff5722, #ffc107);
+      background-size: 400% 400%;
+      animation: gradientBG 10s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .card {
+      width: 90%;
+      max-width: 900px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      overflow: hidden;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .header {
+      background: #e91e63;
+      color: white;
+      font-size: 2.2em;
+      padding: 25px 10px;
+    }
+
+    .images {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .images img {
+      height: 250px;
+      border-radius: 15px;
+      transition: transform 0.5s ease;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .images img:hover {
+      transform: scale(1.05);
+    }
+
+    audio, iframe {
+      margin: 20px auto;
+      display: block;
+      border-radius: 15px;
+    }
+
+    iframe {
+      width: 80%;
+      height: 315px;
+      border: none;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .footer {
+      background: #fff3f0;
+      font-size: 1.4em;
+      padding: 20px;
+      color: #d50000;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .wishes {
+      background: #fff8e1;
+      padding: 15px;
+      font-size: 1.2em;
+      color: #ff5722;
+      overflow: hidden;
+      position: relative;
+      height: 60px;
+    }
+
+    .wishes p {
+      position: absolute;
+      width: 100%;
+      animation: scrollWishes 15s linear infinite;
+      white-space: nowrap;
+    }
+
+    @keyframes scrollWishes {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="header">🌸 जय महेश 🌸<br>महेश नवमी पर्व की शुभकामनाएँ</div>
+
+    <!-- 🌟 Animated Wishes -->
+    <div class="wishes">
+      <p>🌼 शुभ महेश नवमी! भगवान महेश आपकी और आपके परिवार की रक्षा करें। सेवा, त्याग और सदाचार के पथ पर आगे बढ़ें। 🌼</p>
+    </div>
+
+    <div class="images">
+      <img src="C:\Users\indu2\OneDrive\Documents\COLLAGE WORK\Full Stack Developer\jai mahesh 1.jpg" alt="Mahesh Logo">
+      <img src="C:\Users\indu2\OneDrive\Documents\COLLAGE WORK\Full Stack Developer\mahesh image.jpg" alt="Maheshwari Vamshotpatti">
+    </div>
+
+    <!-- 🎵 Audio player -->
+    <audio controls autoplay loop>
+      <source src="C:\Users\indu2\OneDrive\Documents\COLLAGE WORK\Full Stack Developer\MAHESHWARI HAIN HUM ORIGINAL VIDEO ALOK DAGA  MANVI DAGA KOLKATA _ MAHESH NAVMI BEST  SONG.m4a" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <!-- 📽️ Embedded YouTube Video -->
+    <iframe 
+      src="https://www.youtube.com/embed/YOUR_VIDEO_ID?autoplay=1&mute=1&loop=1&playlist=YOUR_VIDEO_ID" 
+      allow="autoplay; encrypted-media" 
+      allowfullscreen>
+    </iframe>
+
+    <div class="footer">
+      सेवा • त्याग • सदाचार <br>
+      🌼 महेश्वरी समाज को नमन 🌼
+    </div>
+  </div>
+
+</body>
+</html>
