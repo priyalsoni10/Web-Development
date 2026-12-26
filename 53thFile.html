@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <body>
+        <!-- Number validation in javascript
+         this jha pr lgta h us object ka reference bn jata h(reference le ke chala jata h) 
+         -->
+        Please Enter your Number <br/>
+        <input type="text" name="" onkeyup="val(this)"/> <!--onkeyup -> processing to check validation -->
+        <div id="res"></div>
+    </body>
+    <script type="text/javascript">
+        document.getElementById('res').style.color = 'red'
+       function val(elem){
+        //    document.getElementById('res').innerText = elem.value // result dekhata h jo  input dete h vo
+        if(isNaN(elem.value)) {          // not a number(NaN)
+            // alert(" No ,It's not a number!");
+          document.getElementById('res').innerText = "Please Enter numbers only" ;
+        }
+        else{
+            // alert("Yes, It's a number! ");
+                      document.getElementById('res').innerText = " ";
+                      if(elem.value.length > 10){
+                        document.getElementById('res').innerText = "Please Enter only 10 digits " ;
+                    }
+                    else{
+                        document.getElementById('res').innerText = " " ;
+                    }
+        }
+
+    }
+    </script>
+</html>

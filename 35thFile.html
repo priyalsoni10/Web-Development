@@ -1,0 +1,67 @@
+<html>
+    <head>
+        <title> Web Deevelopment </title>
+    </head>
+    <body>
+        <!-- Loop
+      1.A loop is used to repeat a block of code until the specified condition is met
+      2.When similar tassk is needed to be done again and again   
+      3.Save time and lead to code reusability
+      4.For Loop
+      1.Start->initialize loop->condition check(if true/false->(if true->statement->increment/decrement)(if false->end))
+      2.Syntax->for(initialization:test condition:increment(+)/decrement(-)){
+          //Statement to be execute if test condition is true }  
+      5.While loop
+      1.A while loop is to be execute a statement or code block repeatedly as long as condition is true  
+      2.Once the condition becomes false the loop terminates(Entry control loop
+      3.while loop->condition->(if true/false->(if true-> statement inside loop)(if false -> Outside loop) )
+        Syntax-> while(expression){
+        // statement to be execute if expression is true }  
+      6.ForEachLoop
+      1.A forEach loop(method)is used to get dsta from js array or object.                    
+      2.The method calls a function once for each element in an array in order.
+      syntax->var cars=['car1','car2','car3'];
+        car.forEach(myfunction)
+      function myfunction(item,index,array){
+      // body of the function  
+      function car(item)
+      function car(item,index)
+      function car(item,index,array)
+      }
+      javascript me array size phlese btne ki jarurat runtime pr change kr skte h 
+        -->
+    </body>
+    <h2>For Loop</h2>
+    <script type="text/javascript">
+        for(var count=5;count>=1;count--){
+            document.write(count+"<br/>")
+        }
+        document.write("Loop Ended")
+    </script>
+    <h2>While Loop </h2>
+    <script>
+    var count = 1
+    while(count<10){
+        document.write(count + "<br/>");
+        count++;
+    }
+    </script>
+    <h2>forEach Loop</h2>
+    <script>                                // item->(here 'car1')required parameter
+        var cars=['car1','car2','car3'];      // index->(here 0 for 'car1') optional
+        cars.forEach(car);       // array->(here cars) optional
+        function car(item,index,array){           // for each array se data nikalta h or jitne item hote h utne baar chalta h
+            //  document.write(item + "<br/>");
+             //document.write(index + "->" + item + "<br/>");
+             array[index] = item + "8" ;//array overwrite kr rhe h
+        }
+        cars.forEach(after); 
+        function after(item,index){           // for each array se data nikalta h or jitne item hote h utne baar chalta h
+            //  document.write(item + "<br/>");
+            document.write(index + "->" + item + "<br/>");
+             
+        }
+        
+    </script>
+
+</html>

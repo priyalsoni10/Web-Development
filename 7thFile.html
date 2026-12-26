@@ -1,0 +1,128 @@
+<html>
+    <head>
+        <title> Web Development </title>
+        <style type="text/css">
+            /* class */
+            .main{
+                   width: 300px;
+                   height: 300px;
+                   background-color:yellow ;
+            }
+            #parent-row-1{
+                width: 300px;
+                height: 150px;
+                background-color: aquamarine;
+            }
+            #parent-row-2{
+                width: 300px;
+                height: 150px;
+                background-color:goldenrod;
+            }
+            .col1{
+                width:150px;
+                height: 150px;
+                background-color:yellow;
+                float:left;
+            }
+            .col2{
+                width:150px;
+                height: 150px;
+                background-color:aquamarine;
+                float:left;
+            }
+        </style>
+        <style type="text/css">
+            .text{
+                width:200px;
+                height:200px;
+                background-color:rgb(243, 118, 118);
+                font-size:30px;
+                color:rgb(163, 206, 240);
+                font-weight:bold;
+                font-style:italic;
+                text-transform:capitalize;
+                text-align:center;
+                text-align:None;
+                word-spacing:10px;
+                letter-spacing:5px;
+
+
+
+            }
+            .para{
+                width: 500px;
+                height: 200px;
+                background-color: burlywood;
+                color:black;
+                font-size:23px;
+                text-align:justify;
+            }
+            .anchor{
+                text-decoration:none;
+            }
+        </style>
+    </head>
+    <!-- Div Tag
+    1.Div tag is known as div tag
+    2.Div tag is used in html to make division of content in the web page like 
+       (text ,imagee,header,footer,navigation bar etc)(division,block) 
+    3.The div tag has both open(<div>) and closing (</div>) tag  and it is mandatory to close the tag
+    4.Cascading Style Sheet
+    Describe how HTML elements are to be displayed on screen
+    CSS covers multiple layout at once 
+    5. Type  of CSS
+    # Internal CSS
+    An internal stylesheet holds CSS rules for the page in the head section of the HTML file
+    # External CSS
+    An external stylesheet is a file containing only CSS syntax
+    # Inline CSS
+    Inline CSS allows you to apply a unique style to one HTML element at a time
+    6.Selector = Selecter are patterns used to select the elements you want to style
+    Two type
+    #class = select all element with class ='intro'
+    #id = select the element with id = 'firstname'
+    class(.class) can be use and called multiple times
+    id(#id) can be use and called single  times it is unique
+    CSS properties
+    width = give width to html element in px or %
+    height = give height to html element in px or %
+    background-color = give background color to the html element using color name or color code
+    float = give direction to html element left or right
+    font-size = It is used to defined the size of text px,em,% are used
+    color = It is used to define the color of text color name or color code used
+    font-weight = it is used to define the boldness or bold are used
+    font-style = it is used to change the style of the text normal,italic or oblique are used
+    text-align = it is used to align the text left,right,center,justify
+    text-decoration = it is used to decorate the text underline or none
+    text-transform = it is used to define the case of the text uppercase 
+    lowercase,capitalize are used
+    word-spacing = it is used to define the space between two words px or %
+    letter-spacing = it is used to define space between each letter px or %
+    -->
+    <h1> Div Tag </h1>
+    <body>
+       <div class="main"> <!--Main div--> 
+        <!-- Parent div row 1 -->
+         <div id="parent-row-1">
+            <div class="col1"> Home </div>  <!--col1-->
+            <div class="col2"> About </div> <!--col2-->
+        </div>
+        <hr/>
+        <!-- Parent div row 2 -->
+         <div id="parent-row-2">
+            <div class="col1"> Gallery </div>  <!--col1-->
+            <div class="col2"> Contact</div> <!--col2-->
+        </div>
+      </div>
+      <h2>Text</h2>
+      <!-- <h1>Hello</h1> -->
+       <div class="text" > Hello World </div>
+       <a href="" class="anchor">Hello</a>
+       <p class="para">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+        Harum quibusdam rem tempore velit fuga ullam veniam sunt vel quas dolor, 
+        tenetur atque ut,dolores dolorem quam enim exercitationem magni alias.
+        </p>
+       
+    </body>
+</html>

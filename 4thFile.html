@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <Body>
+        <!--Table tag
+        1.Show table data which are related to each other
+        2.Close tag -> <table></table>  
+        3.<thead></thead> tag is used to define header of the table
+        4.<tbody></tbody> tag defines body of the table
+        5.<tr></tr> tag is used to define new row of the table
+        6.<th></th> is used to heading of each column inside the table row
+        7.<td></td> is used to show the data inside the table row 
+        8.Table Attributes 
+        9.<table></table>=bgcolor,align,border,cellspacing,cellpadding,width,
+        height (cellpadding = inside cell space,cellspacing = outside cell space)
+        10.<tr></tr> = bgcolor, align
+        11.<td></td> or <th></th>  = bgcolor, rowspan,colspan
+        rowspan= two row ki space lega , colspan= two column ki space lega
+        -->
+       <H1> Table Tag </H1>
+          <table  bgcolor='Yellow' border="2px" align="center" cellpadding="10"
+            cellspacing="5" width="500" height="200"  >
+            <!-- Table heading -->
+            <thead>
+                <tr>
+                    <th> Course </th>
+                    <th> Fee </th>
+                    <th bgcolor="pink"> Duration </th>
+                </tr>
+            </thead>
+            <!-- Table body -->
+            <tbody>
+                <!-- Row 1 -->
+                <tr align="center">
+                    <td colspan="3"> Web Development </td>
+                    <td> 10000 </td>
+                    <td> 2.5 - 3 Months </td>
+                </tr>
+                <!-- Row 2 -->
+                <tr align="center">
+                    <td rowspan="3"> Laravel </td>
+                    <td> 7000 </td>
+                    <td> 2 Months </td>
+                </tr>
+                <!-- Row 3 -->
+                <tr>
+                    <td row span="1" colspan="1" bg color="salmon"></td>
+                    <td row span="5" bgcolor="red"></td>
+                    <td colspan="5" bgcolor="green"></td>
+                </tr>
+                <!-- Row 4 -->
+                 <tr>
+                   <td row span="3" bgcolor="red"></td>
+                </tr>
+                <!-- Row 5 --> 
+                <tr>
+                    <td colspan="3" bgcolor="green"></td>
+                </tr>
+            </tbody>
+
+          </table>
+
+        
+        
+        
+    </Body>
+</html>

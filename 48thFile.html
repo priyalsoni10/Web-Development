@@ -1,0 +1,60 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <body>
+           <!-- Window screen object in javascript
+        The screen objects contains information about the visitor's screen
+        availHeight->Returns the height of the screen (excluding the windows taskbar)
+        syntax->screen.availHeight
+        availWidth->Returns the width of the screen (excluding the windows taskbar)
+          syntax->screen.availwidth
+        colorDepth->Returns the bit depth of the color palette for displaying images
+          syntax->screen.colorDepth
+        height->Returnss thee total height of the screen
+          syntax->screen.height
+        pixelDepth->Return the color resolution(in bits per pixel)of the 
+          syntax->screen.pixelDepth
+        width->Returns the total width of the screen
+        screen.widt
+        -->
+        <h1> Window Screen object(browser)</h1>
+        <button onclick="AvailHeightTest()"> Available Height </button> <!-- height without taskbar-->
+        <button onclick="ActualHeightTest()"> Actual  Height </button>  <!-- height with taskbar-->
+        <button onclick="AvailWidthTest()"> Avail  Width </button>  <!-- Available width same as actual width without taskbaar-->
+        <button onclick="ActualWidthTest()"> Actual  Width </button>  <!-- same as available width  without taskbar-->
+        <button onclick="ColorDepthTest()"> Color Depth </button>  <!-- color patels -24px may be change in other system -->
+        <button onclick="PixelDepthTest()"> Pixel Depth </button>  <!-- 24px ki image bn skti h -->
+        
+    </body>
+    <script type="text/javascript">
+      function AvailHeightTest(){
+        var height = screen.availHeight;
+        alert(height)
+      }
+      function ActualHeightTest(){
+        var height = screen.height + "px";
+        alert(height)
+      }
+      function AvailWidthTest(){
+        var width = screen.availWidth + "px";
+        alert(width)
+      }
+      function ActualWidthTest(){
+        var width = screen.availWidth + "px";
+        alert(width)
+      }
+      function ColorDepthTest(){
+        var ColorDepth = screen.colorDepth;
+        alert(ColorDepth)
+      }
+      function ColorDepthTest(){
+        var ColorDepth = screen.colorDepth;
+        alert(ColorDepth)
+      }
+      function PixelDepthTest(){
+        var PixelDepth = screen.pixelDepth;
+        alert(PixelDepth)
+      }
+    </script>
+</html>

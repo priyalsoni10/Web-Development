@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title> Web Development </title> 
+    </head>
+    <body>
+        <!-- Function in JavaScript
+        Function are group of code or program which is used more often.
+        It leads programming to code vreusbility and clean code.
+        Type of function
+        1.Predefined function -> Such function are defined at the time of making of any language.eg alert()
+        2.User defined function -> Such functin are defined by users according to their needs.eg Sum()
+        Syntax-> function <functionName>(){
+            // function body} 
+
+        Argumentts -> function <functionName>(a,b){
+            // function body} 
+        -->
+        <input type="text" name="" id="name"/> 
+        <button onclick="greet()">Greet </button> 
+        <div class="greet">
+
+        </div>  
+         
+
+    </body>
+    <script type="text/javascript">
+      function greet(){
+      var name  = document.getElementById("name").value;
+      var string = "Hello " + name;    
+      document.getElementsByClassName("greet")[0].innerHTML = string; 
+    //   alert(name);    
+      } 
+
+    </script>
+</html>

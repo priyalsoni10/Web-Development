@@ -1,0 +1,50 @@
+<html>
+  <head>
+        <title> Web Development </title>
+  </head>
+    <body>
+       <h1>Calculator</h1>
+       <input type="number" name="first" id="first" step="any"/>
+       <select id="operator">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">x</option>
+        <option value="/">/</option>
+        <option value="%">%</option>
+         </select>
+       <input type="number" name="second" id="second" step="any"/>
+       <br/><br/>
+       <button onclick="cal()"> Calculate </button>
+       <input type="text" name="" id="result" readonly=""/>
+
+    </body>
+    <script type="text/javascript">
+        function cal(){
+           var operand1= document.getElementById('first').value;
+           var operand2= document.getElementById('second').value;
+           var operator= document.getElementById('operator').value;
+        //    alert(operand1);
+        //    alert(operand2);
+        //   alert(operator);
+        if(operator == "+"){
+            var result =  parseInt(operand1) + parseInt(operand2); // parseInt convert string into integer
+        }
+        if(operator == "-"){
+            var result =  parseInt(operand1) - parseInt(operand2); // parseInt convert string into integer
+        } 
+        if(operator == "*"){
+            var result =  parseInt(operand1) * parseInt(operand2); // parseInt convert string into integer
+        }
+        if(operator == "/"){
+            var result =  parseInt(operand1) / parseInt(operand2); // parseInt convert string into integer
+        } 
+        if(operator == "%"){
+            var result =  parseInt(operand1) % parseInt(operand2); // parseInt convert string into integer
+        }
+        // alert(result);
+           document.getElementById('result').value = result; // display the result in the text box
+        }
+
+
+    </script>
+</html>                                                                                                                                                                                             

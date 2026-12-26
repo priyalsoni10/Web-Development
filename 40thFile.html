@@ -1,0 +1,74 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <body>
+         <!-- List of Methods
+         1.Date()-> To get the current and time details according to the brower
+         2.getFullYear()->Get the year as a four digit number(yyyy)
+         3.getMonth()->Get the month as a number(0-11)
+         4.getDate()->Get the day as a number(1-31)
+         5.getHours()->Get the hour(0-23)
+         6.getMinutes()->Get the minute(0-59)
+         7.getSeconds()->Get the second(0-59)
+         8.getTime()->Get the millisecond(0-999)
+         9.getMilliseconds()->Get the time (millisecond since january 1,1970)
+         10.getDay()->Get the weekday as a number (0-6)
+        -->
+         <h1 id="res"></h1>
+         <button onclick="getDate()">Date</button>
+         <button onclick="year()">Year</button>
+         <button onclick="month()">Month</button>
+         <button onclick="hour()">Hours</button>
+         <button onclick="toDate()">Date</button>w
+         <button onclick="minute()">Minute</button>
+         <button onclick="day()">Day</button>
+         <button onclick="millisecond()">Millisecond</button>
+         <button onclick="time()">Time in Millisecond from 1970 till today</button>
+         <button onclick="second()">Second</button>
+    </body>
+    <script>
+      var date = new Date();// date name ki class ka instance create kr rhe h
+      function getDate(){
+        document.getElementById("res").innerText = date;
+      }  
+      function year(){
+        document.getElementById("res").innerText = date.getFullYear();
+      } 
+       function month(){
+        var month = ["January","February","March","April","May","June","July","August"
+        ,"September","October","November","December"]
+        document.getElementById("res").innerText = date.getMonth();// output 3
+        document.getElementById("res").innerText = month[date.getMonth()];// output April
+      } 
+      function hour(){
+        document.getElementById("res").innerText = date.getHours();
+
+      }
+      function toDate(){
+        document.getElementById("res").innerText = date.getDate();
+
+      }
+      function minute(){
+        document.getElementById("res").innerText = date.getMinutes();
+
+      }
+      function day(){
+        document.getElementById("res").innerText = date.getDay();
+
+      }
+      function millisecond(){
+        document.getElementById("res").innerText = date.getMilliseconds();
+
+      }
+      function time(){
+        document.getElementById("res").innerText = date.getTime();
+
+      }
+      function second(){
+        document.getElementById("res").innerText = date.getSeconds();
+
+      }
+
+    </script>
+</html>

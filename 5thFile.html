@@ -1,0 +1,71 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <body>
+        <!--Form
+        1.An html form is used to collect user input the user input can be sent to a 
+        server for processing
+        2.<form></form> tag is used to create a form
+        3.List of form elements = Text input controls,checkboxes control,Radio box controls,select
+        box control,file select boxes,Hidden controls,clickable buttons , submit and reset button 
+        4.<form></form>
+        a.Textbox = used to take small text as input
+        b.Textarea = used to take large text as input
+        c.Radio Button = used to select only one item among 2-3
+        d.Submit Button = used to submit the form
+        e.Reset Button = Reset the input text
+        5.<input/>
+        a.Open tag
+        bType
+        c.value
+        d.Placeholder
+        5.Form elements 
+        Select box = dropdown
+        a.<select></select>
+        b.<optgroup label=''></optgroup lable> = group of country = asia contenant
+        c.<option></option>
+        Check box
+        File input
+        <fieldset></fieldset>
+        a.<legend></legend>
+        -->
+        <H1>Form</H1>
+        <form>
+            <fieldset>
+                <legend>Enquiry</legend>
+            Name: <input type="Text" name="name" value="" placeholder="Enter your name here..."/><br/><br/>
+            Address: <textarea name="address" placeholder="Enter your address here..."></textarea><br/><br/>
+            Gender:
+            <input type="radio" value="m" name="gender"/> Male
+            <input type="radio" value="f" name="gender"/> Female
+            <input type="radio" value="f" name="gender"/> other
+            <br/><br/>
+            Country:
+            <select>
+                <option>Please select Country </option>
+                <optgroup label="Asia">
+                   <option value="India">India</option>
+                   <option value="Sri Lanka">Sri Lanka</option>
+                </optgroup>
+                <option value="Greece">Greece</option>
+                <option value="Germany">Germany</option>
+                <option value="Europe">Europe</option>
+            </select>
+            <br/><br/>
+            Hobbies:
+            <input type="checkbox" name="hobbies">Dance
+            <input type="checkbox" name="hobbies">Singing
+            <input type="checkbox" name="hobbies">Acting
+            <br/><br/>
+            Image:
+            <input type="file" name="image"/>
+
+            <br/><br/>
+            <input type="submit" value="Submit"/>
+            <input type="reset" value="Reset"/><br/><br/>
+            
+        </fieldset>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <h1>Get Elements By Name  Methods and Get Element By Tag </h1>
+    <body>
+        <!-- Event in javascript
+        1.In programming event is an occurrence of any action
+        2.When we use javascript in html page ,javascript can react with events
+        3.Eg when user click mouse button or pres  any key on the keyboard
+        4.List of Mouse Keyboard event in javascript
+        1.onclick-The Event occurs when the user clicks on an element
+        2.Oncontextmenu-User right clicks on an element to open a contextmenu
+        3.ondblclick-The user double click on element
+        4.onmousedown-User presses a mouse button over an element
+        5.onmouseenter-the pointer moves onto an element
+        6.onmouseleave-the pointer moves out an element
+        7.onmousemove-the pointer moving while it is over an element
+        8.onmouseover-when the pointer is moved onto over an element or one of its children
+        10.onmouseout-Use movees the pointer out of  an element or one of its children
+        11.onmouseup-The user release a mouse button while over an element
+        12.onkeydown-When the userv is pressing a key down
+        13.onkeypress-The moment the  user starts pressing a key
+        14.onkeyup-the user release a key
+        15 Form 
+        1.onblur-When an element loses focus
+        2.onchange-the content of a form element changes(for <input>,<select>,<textarea>)
+        3.onfocus-An element gets focus
+        4.oninput-User input on an element
+        5.onreet-A form is reset
+        (for <input="search">)
+        6.onselect-The user select some text(for<input> and <textarea>)
+        7.onsubmit-A form is submitted
+        Document
+        onload-When document is fully loaded
+        document.getElementsByName() and document.getElementsByTagName()
+        -->
+        <input type="" name="u_name"/>
+        <button onclick="getName()">Submit</button>
+        <h2></h2>
+    </body>
+   
+    <script type="text/javascript">
+        function getName(){
+            var uName = document.getElementsByName('u_name')[0].value; // name ka array bnaega pr  display nhi krega
+            // console.log(uName);
+            document.getElementsByName('u_name')[0].value = "";
+            document.getElementsByTagName("h2")[0].innerHTML=uName;// name ka array bnaega pr  display  krega
+        }
+
+    </script>
+</html>

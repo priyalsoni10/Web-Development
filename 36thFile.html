@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title> Web Development</title>
+    </head>
+    <body>
+        <!-- Continue and Break Statement
+        1.The continue statement is used to skip the current iteration and go to next iteration. 
+        2.Syntax-> continue; It is also a keyword.
+        while(testExpression){// codes 
+        if(testExpression){
+        continue;} //codes    // continue ke baad ka code ignore krr deta h
+        } 
+        do{//code } if(testExpression){
+        continue;}//codes}while(textWxpression)
+        for(init;textExpression;update){
+        //codes
+        if(testExpression){
+        continue;}//codes}
+        Break Statement
+        1.The break statement is used to break the execution of current loop or switch case
+        2.As soon as it is encountered the flow of the program goes to next statement of loop or switch case
+        3.Syntax:break; It is also a keyword
+        while(testExpression){// codes 
+        if(testExpression){
+        break;} //codes    // continue ke baad ka code ignore krr deta h
+        } 
+        do{//code } if(testExpression){
+        breaak;}//codes}while(textWxpression)
+        for(init;textExpression;update){
+        //codes
+        if(testExpression){
+        break;}//codes}
+
+         -->
+    </body>
+    <h2>Continue Statement</h2>
+    <script type="text/javascript">
+      for(var i=0;i<11;i++){
+        // if(i==5){ // 5 ko chodkr aage continue krega 1234678910
+           if(i%2!=0){
+            continue;
+        }
+        document.write(i+"<br/>");
+      }
+
+    </script>
+    
+    <h2>Break Statement</h2>
+    <script type="text/javascript">
+       for(var a=10; a>0; a--){
+             if(a==5){
+                break;
+             }
+            document.write(a+"<br/>");
+        }
+        
+    </script>
+
+</html>

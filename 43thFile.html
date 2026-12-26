@@ -1,0 +1,74 @@
+<html>
+    <head>
+        <title> Web Development</title>
+        <style type="text/css">
+          h2{
+            font-size:100px;
+            text-align:center;
+            font-family:Verdana;
+          }
+        </style>
+    </head>
+    <h1> Set interval method </h1>
+    <body onload="showTime()">
+       <!-- Set Interval Method in javascript
+       1.The setInterval()method repeat a given function at every given time interval
+       2.Syntax-window.setInterval(function,milliseconds);
+       3.function:first parameter is the function to be executed
+       4.milliseconds-Indicates the length of the time interval between each execution 
+       Set Time Out Mrthod
+       1.The setTimeout() method executes a funcctin after waiting a specified number of milliseconds
+       2. Syntax window.setTimeout(function ,milliseconds)
+       3.Function- first parameter is the function to be executed
+       4.milliseconds-Indicates the number of milliseconds before takes place 1sec=1000ms
+    -->
+       <button onclick="test()"> Try it </button>
+       <button onclick="test1()"> Try it </button>
+        <h2></h2>
+    </body>
+  
+    <script type="text/javascript">
+      function test(){
+        setInterval(
+            function(){
+               alert("Hello Everyone!");
+            },
+             4000
+    )
+}
+    </script>
+  
+    <script type="text/javascript">
+        function test1(){
+          setTimeout(
+            function(){
+                // alert("What's Up!");
+                document.write("Welcome to my webpage")
+            },2000
+          )  
+           }
+
+    </script>
+    
+    <script>
+           function showTime(){
+            var d = new Date();
+            var h = d.getHours();
+            var m = d.getMinutes();
+            var s = d.getSeconds();
+            var session = "PM";
+            if (h > 12){
+              h = h-12; // h=13 h-12 = 1 
+            }
+            if(h >= 12){
+              session = "AM";
+            }
+            h = h < 10? "0" + h: h;
+            m = m < 10? "0" + m: m;
+            s = s < 10? "0" + s: s;
+            var time = h + ":" + m + ":" + s + " " +  session;
+             document.getElementsByTagName("h2")[0].innerText = time;
+            setTimeout(showTime,1000);
+           }
+    </script>
+</html>

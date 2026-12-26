@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <script type="text/javascript">
+         // Alone this(ye jab akela ho)
+        //  var x = this; // ye usko refer krega jiske leye lekh gya h (output->object window)
+        //  alert(x);
+        //  document.write("<h1>" + x );
+            // Object +
+            // // this usko refer krta jiske under this use kiya gya ho(like person)  
+            var person = {
+                firstName : "Priyal",
+                secondName : " Soni",
+                fullName: function(){
+                    return this.firstName + this.secondName ;
+                }
+            };
+            document.write("<h1>" + person.fullName() ); // person.fullName object h
+            function remove(element){
+                element.style.display = 'none';
+                alert(this);//aleret(this) call krne pr kuch nhi tha to global object(this) ko consider kr leya
+            }    
+                
+    </script>
+    <body>
+        <!-- This keyword in javascript
+         1.this keyword in javascript is used to refer the object it belongs to.
+         2.In a method ,this refer to the owner object.
+         3.Alone ,this refer to the global object.
+         4.In a function, this refer to the global object.
+         5.In a function, in strict  mode ,this is undefined.
+         6.In an event,this refer to the element that received the event.
+-->
+ <br/>   
+<!-- <button onclick="this.style.display='none' "> Click me to hide me </button> -->
+<!-- <button onclick="this.style.background='orange' "> Click me to change background </button> -->
+<button onclick="remove(this) "> Click me to hide me </button>
+    </body>
+</html>

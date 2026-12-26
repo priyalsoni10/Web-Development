@@ -1,0 +1,56 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <h1> Set Interval Out</h1>
+    <script type="text/javascript">
+        var myfun = setInterval(count,1000); 
+        c=0;
+        function count(){
+            document.getElementById("h2").innerText=c;
+            c++;
+               }
+               function stop(){
+                clearInterval(myfun);
+               }
+    </script>
+    <body>
+        <!-- Java VS JavaScript
+    Java
+     Java is a programming language .It was invented by James Gosling and developed by Sun Microsystems.
+    It was first released in 1995 and several version have been launched since then.  
+    It is fully object oriented programming language
+    It supports all the feature of oops
+    It uses objects to perform task
+    Java applicationor prograams need Jav virtual machine(JVM),JDK,JRE
+    Installation of these are needed for compilation 
+    Java syntax are similar to C and C++ programming language
+    It used classes and objects
+    Java programs are compiled and interpreted as programming laanguage(server baased lnguage)
+    Java is used to develop all type of application
+    It includes desktop application well as mobile application
+
+    JavaScript
+    JavaScript is a scripting language.It waas created by Brendan Eich at Netscape.
+    It was first released in 1990 as livescript
+    Later it was named as javascript
+    JavaScript is object based scripting language
+    It does not support all features of oops
+    It is mostly function based
+    JavaScript needed only browser to run and need not to be compiled
+    So theree is no need of initial setups
+    JavaScript syntax are similar toc language
+    It naming convention are similar to java 
+    JavaScript is only interpreted as it i a scripting language language or plain text code(clientside language)
+    JavaScript is used to make web sites and web application
+    It is used to implement client sites logics 
+    It is used to implement client sites logics
+
+    JavaScript HTML| DOM HTML| Document Object Model 
+    HTML DOM document ko object model me  convert krta h(page load hone ke baaad) \
+    
+    -->
+        <h2 id="h2"></h2>
+        <button onclick="stop()"> Stop </button>
+    </body>
+</html>

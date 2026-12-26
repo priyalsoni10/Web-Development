@@ -1,0 +1,88 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <h1> Prompt function </h1>
+    <body>
+        <!--Prompt function 
+        Conditional statement
+        Conditional statement(control statement) used to change the flow of the program's execution.
+        Conditional statements are used to perform different actions based on different conditions.
+        The if statement is the most common conditional statement.
+        Two posible cases either true or false. 
+        The if statement executes a block of code if its condition is true.
+        The else statement executes a block of code if its condition is false.
+        The else if statement is used to specify a new condition if the first condition is false.
+        The switch statement is used to perform different actions based on different conditions.
+        The switch statement is an alternative to the if statement.
+        The switch statement is used to perform different actions based on different conditions.
+        IF-> if proved true perform function or display information
+        Syntax:
+        if(condition) {
+            // code to be executed if condition is true
+        }
+        ELSE-> if proved false perform function or display information
+        Syntax:
+        if(condition) {
+            // code to be executed if condition is true
+        } else {
+            // code to be executed if condition is false
+        }
+        ELSE IF-> if proved false perform function or display information
+        Syntax:
+        if(condition1) {
+            // code to be executed if condition1 is true
+        } else if(condition2) {
+            // code to be executed if condition2 is true
+        } else {
+            // code to be executed if both condition1 and condition2 are false
+        }
+        SWITCH-> if proved true perform function or display information
+        if-else->if proved true perform function or display information
+                if false perform any other task
+        if-else if->if proved true perform function or display information
+                if false perform any other task
+                if false check another if condition and perform function or display information 
+        -->
+        Name: <i id="result"></i><br/>
+        <button onclick="call()">Call</button>
+
+
+    </body>
+  
+    <script type="text/javascript">
+        function call(){
+            var name = prompt("Enter your name: ","");
+            // document.write("Hello " + result + "<br/>");
+            document.getElementById('result').innerHTML =  name ;
+        }
+    </script>
+    <br/><br/>
+    <h1>Age Verification</h1>
+    <script>
+        // if else
+        // var age = 16;
+        // if (age >= 18) {
+        //     // alert(" yes you can vote");
+        //     document.write("<h1>You are eligible to vote.<h1>");
+        // } else {
+        //     // alert(" no you can not vote");
+        //     document.write("<h1>You are not eligible to vote.<h1>");
+        // }
+        // if else if
+        var age = 17;
+        if(age>=18 && age<=60){
+            // alert("yes you can vote");
+            document.write("<h1>You are eligible to vote.<h1>");
+            }
+            else if (age == 17){
+                // alert("no you can not vote");
+                document.write("<h1>Please wait one or more year.<h1>");
+            }
+            else {
+                // alert("no you can not vote");
+                document.write("<h1>You are not eligible to vote.<h1>");
+            }
+            
+    </script>
+</html>

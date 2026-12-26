@@ -1,0 +1,13 @@
+.main{
+    width: 1000px;
+    height:400px;
+    background:rgb(238, 114, 114);
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+.main:hover{
+    background:goldenrod;
+    color:white;
+    height:300px
+}

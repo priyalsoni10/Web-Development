@@ -1,0 +1,66 @@
+<html>
+    <head>
+        <title> Web Development </title>
+        <style type="text/css">
+            #main{
+                color: rgb(238, 31, 117);
+                font-size: 50px;
+                text-align: center;
+                margin-top: 50px;
+                cursor:pointer;
+                transition:2s;
+            }
+        </style>
+    </head>
+    <body>
+       <!-- Modify CSS using JavaScript
+        ClearTimeout Method- The clearTimeout()methods clears a timer set with the setTimeout()method
+        koe function settime chalne vala ho use rokne ke leye
+        The Id value returned by setTimeout()is used as the parameter for the clearTimeout()method
+        myVar=setTimeout('function',millliseconds);
+        clearTimeout(myVar);
+        Clear Interval Method-The clearInterval()method clears a timer set with the setInterval() method
+        kese set Interval jo bar bar automaatic  call hota h usko rokne ke leye
+        The Id value returned by setInterval() is used as the parameter for the clearInterval() method
+        myVar=setInterval("function","milliseconds");
+        clearInterval(myVar);
+  
+  
+        -->
+       <div id="main" onmouseenter="modify()" onmouseleave="unmodify()">
+       Hello Everyone! Welcome to Web Page...
+    </div>
+    <button onclick="start()"> Start </button>
+    <button onclick="stop()"> Stop </button>
+ 
+  </body>
+   <script type="text/javascript">
+    function modify(){
+       document.getElementById('main').style.fontSize="100px";
+       document.getElementById('main').style.color='goldenrod';
+       document.getElementById('main').style.family='verdana';
+    //    camel case(fontSize)
+       
+    }
+    function unmodify(){
+        document.getElementById('main').style.fontSize="50px";
+        document.getElementById('main').style.color=' rgb(238, 31, 117)';
+        document.getElementById('main').style.family='';
+    }
+</script>
+<script type="text/javascript">
+      var my;
+      function start(){
+          my = setTimeout(
+            function(){
+              document.write("<h1>How are you!</hr>")
+          },5000
+          ) 
+      }
+      function stop(){
+         clearTimeout(my); 
+         alert('Time Out Stop') 
+      }
+</script>
+
+</html>

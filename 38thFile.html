@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <body>
+        <!-- Array Methods
+        1.valueOf()->To print the data of array
+        2.isArray()->Check if the variable is an array or not
+        3.concat()->Join several array into one
+        4.indexOf()->Return the primitivevalue of the specified object
+        5.join()->Combine element of an aray into single string and return the string 
+        -->
+    </body>
+    <script type="text/javascript">
+    var fruits = ["Mango","Grapes","Orange","Pineapple","Banana"];
+    var vegetables = ["Potato","Ladyfinger","Ginger"]
+    // alert(Array.isArray(arr))
+    var arre // false
+    // var flag = Array.isArray(fruits);// check krta h ki arrayh ya nhi ->true /false deta h
+    // var flag = fruits.valueOf(); // fruit vala array dega
+    // var flag = fruits.join();// by default comma seperate dega or hum format de skte h(/)
+    // var flag = fruits.join("!");// by default comma seperate dega or hum format de skte h(/)
+    var concat1 = fruits.concat(vegetables);
+    var concat2 = vegetables.concat(fruits);
+    var index = concat1.indexOf("Pineapple");
+    // var index = concat1.indexOf("Pineapple");
+    // var index1 = concat2.indexOf("Pineapple");// output  6
+    // var index2 = fruits.indexOf("Grapes");//output 1
+    var index3 = vegetables.indexOf("Potato");
+    var index4 = vegetables.indexOf("Pineapple");// -1 output  dega (nhi mial)
+    
+    // document.write("<h3>"+ concat1 +"</h3>");//True 
+    // document.write("<h3>"+ concat2 +"</h3>");//True 
+    // document.write("<h3>"+ index +"</h3>");//True // output 3
+    // document.write("<h3>"+ index1 +"</h3>");//True 
+    // document.write("<h3>"+ index2 +"</h3>");//True 
+    // document.write("<h3>"+ index3 +"</h3>");//True  output 0
+</script>
+</html>

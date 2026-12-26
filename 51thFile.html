@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <body>
+        <!-- Event Listner in javascript
+    1.Event Listner is used to perform any task on any event of any element 
+    2.Using event listner one can add and remove task on the ocurrence of any event for an element
+    3.It is a part  of JS DOM   
+    addEventListner method
+    1.The addEventListner()method attaches an event handler to the specified element
+    2.The addEventListner()method attaches an event handler to an element without
+     overwriting existing event handlers
+    3.One can add many event handlers to one element 
+    4.Syntax -> element.addEventListner(event,function);  
+
+    4.Remove Event listner
+    1.The removeEventListner() method removes an event handler to the specified element
+    2.Syntax:element.removeEventListner(event,function);
+     -->
+    <div id = "counter"></div>
+    <button id = "btn"> Click me </button>
+    <button id = "stop" onclick="stop()"> Stop </button>
+    </body>
+    <script type="text/javascript">  
+        var i = 0;
+        // document.getElementById('btn').addEventListener("click",
+        //    function(){
+        //     document.getElementById('counter').innerText = i;
+        //     i++;
+        //  }
+        //  )# inline function lagaya tha
+        document.getElementById('btn').addEventListener("click", counter);
+         function counter(){
+            document.getElementById('counter').innerText = i;
+            i++;
+         }
+        document.getElementById('btn').addEventListener("mouseenter",colorChange);
+        function colorChange(){
+              document.getElementById('counter').style.background = "orange";
+        }
+        function colorChange(){
+              document.getElementById('counter').style.color = "red";
+        }
+        document.getElementById('btn').addEventListener("mouseleave",colorChange1);
+        function colorChange1(){
+              document.getElementById('counter').style.color = "black";
+        }
+        function stop(){
+            // alert("stop");
+            document.getElementById('btn').removeEventListener("click",counter);
+                }
+     </script>
+</html>

@@ -1,0 +1,103 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+
+    <script>
+
+    </script>
+    <body>
+        <!-- Math Object
+    1.The math object contains some predefined mathematical methods
+    2.These methods are used to perform mathematical calculation on numerical values
+    3.To access these methods Math.keyboard is used
+    4.Math object methods
+    Math.PI->Return the value of PI(3.141592653589793) 
+    Math.round(x)->Return the round value of x to its nearest integer 
+    Math.pow(x,y)->Return the value of x to the power y
+    Math.sqrt(x)->Return the square root of x 
+    Math.abs(-x)->Return the positive value of x 
+    Math.ceil(x)->Return the value of x round up to its nearest integer 
+    Math.floor(x)->Return the value of x round down to its nearest integer 
+    Math.min(x,y,z)->Return the minimum value among x,y and z
+    Math.max(x,y,z)->Return the maximum value among x,y and z
+    Math.random->Return random decimal value in between 0 and 1
+    -->
+    <button onclick="PIValuefun()"> Value of PI </button>
+    <button onclick="Roundfun()"> Round Value </button>
+    <button onclick="Powerfun()"> Power </button>
+    <button onclick="Squarefun()"> Square  </button>
+    <button onclick="Absolutefun()"> Absolute  </button>
+    <button onclick="RoundUpfun()"> Round Up (ceil)  </button>
+    <button onclick="RoundDownfun()"> Round Down (floor)  </button>
+    <button onclick="MinimumValuefun()"> Minimum Value   </button>
+    <button onclick="MaximumValuefun()"> Maximum Value   </button>
+    <button onclick="RandomValuefun()"> Random Value   </button>
+    <button onclick="getOtp()"> OTP   </button>
+    </body>
+     <script type="text/javascript">
+      function  PIValuefun(){
+        PIValuefun = Math.PI;
+        document.write(PIValuefun);
+      }
+      function Roundfun(){
+        var x = 3.4;
+        Roundfun = Math.round(x);
+        document.write(Roundfun);
+      }
+    function Powerfun(){
+        var x = 7;
+        var y = 2;
+        Powerfun = Math.pow(x,y)
+        document.write(Powerfun);
+      }
+     
+    function Squarefun(){
+        var x = 25;
+        Squarefun = Math.sqrt(x);
+        document.write(Squarefun);
+      }
+    function Absolutefun(){
+        var x = -25;
+        Absolutefun = Math.abs(x);
+        document.write(Absolutefun);
+      }  
+    function RoundUpfun(){
+        var x = 2.7;
+        RoundUpfun = Math.ceil(x);
+        document.write(RoundUpfun);
+      }  
+    function RoundDownfun(){
+        var x = 2.2;
+        RoundDownfun = Math.floor(x);
+        document.write(RoundDownfun);
+      }  
+    function MinimumValuefun(){
+        var x = 37.45;
+        var y = 23.15;
+        var z = 59.15;
+        MinimumValuefun = Math.min(x,y,z);
+        document.write(MinimumValuefun);
+      }  
+    function MaximumValuefun(){
+        var x = 8;
+        var y = 10;
+        var z = 4;
+        MaximumValuefun = Math.max(x,y,z);
+        document.write(MaximumValuefun);
+      }  
+    function RandomValuefun(){
+        RandomValuefun = Math.random();
+        document.write(RandomValuefun);
+      }  
+    function getOtp(){
+        var x = Math.random()*10000 ;
+        alert(x)
+        var otp = Math.floor(x);
+        document.write(otp);
+    }
+    
+      
+
+     </script>
+</html>

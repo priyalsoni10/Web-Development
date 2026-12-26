@@ -1,0 +1,61 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    <body id="body">
+        <!-- Window Print in javascript
+         window.print() ye print krta h
+         Browser ke page pr jitne bhi cheze h vo print krr dega ((button ,image and content)
+        -->
+        <center>
+            <div>
+                <img src="C:\Users\indu2\OneDrive\Documents\COLLAGE WORK\Full Stack Developer\download (2).jpg" width="500px"/>
+            </div>
+        <h1> Printable data</h1>
+        <p id="data">
+            
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dignissimos reiciendis quasi ut expedita illum eum asperiores et 
+        labore placeat pariatur accusamus iure, dolorem facilis, voluptates, veritatis quos omnis vitae cumque unde odit est 
+        nisi amet tempore. Eveniet, repellat? Ducimus repellat minima quis, accusantium alias illo ullam. 
+        Asperiores impedit dolores nulla quisquam, similique eaque fuga ea delectus!Lorem ipsum dolor, sit amet consectetur 
+        adipisicing elit. Dignissimos reiciendis quasi ut expedita illum eum asperiores et 
+        labore placeat pariatur accusamus iure, dolorem facilis, voluptates, veritatis quos omnis vitae cumque unde odit est 
+        nisi amet tempore. Eveniet, repellat? Ducimus repellat minima quis, accusantium alias illo ullam. 
+        Asperiores impedit dolores nulla quisquam, similique eaque fuga ea delectus!Lorem ipsum dolor, 
+        sit amet consectetur adipisicing elit.Dignissimos reiciendis quasi ut expedita illum eum asperiores
+        et labore placeat pariatur accusamus iure, dolorem facilis, voluptates, veritatis quos 
+        omnis vitae cumque unde odit est nisi amet tempore. Eveniet, repellat? 
+        Ducimus repellat minima quis, accusantium alias illo ullam. Asperiores impedit dolores nulla quisquam, similique eaque fuga ea delectus!
+         </p>
+        
+         <button onclick="printPage()"> Print Content </button>
+         <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dignissimos reiciendis quasi ut expedita illum eum asperiores et 
+            labore placeat pariatur accusamus iure, dolorem facilis, voluptates, veritatis quos omnis vitae cumque unde odit est 
+            nisi amet tempore. Eveniet, repellat? Ducimus repellat minima quis, accusantium alias illo ullam. 
+            Asperiores impedit dolores nulla quisquam, similique eaque fuga ea delectus!Lorem ipsum dolor, sit amet consectetur 
+            adipisicing elit. Dignissimos reiciendis quasi ut expedita illum eum asperiores et 
+            labore placeat pariatur accusamus iure, dolorem facilis, voluptates, veritatis quos omnis vitae cumque unde odit est 
+            nisi amet tempore. Eveniet, repellat? Ducimus repellat minima quis, accusantium alias illo ullam. 
+            Asperiores impedit dolores nulla quisquam, similique eaque fuga ea delectus!Lorem ipsum dolor, 
+            sit amet consectetur adipisicing elit.Dignissimos reiciendis quasi ut expedita illum eum asperiores
+            et labore placeat pariatur accusamus iure, dolorem facilis, voluptates, veritatis quos 
+            omnis vitae cumque unde odit est nisi amet tempore. Eveniet, repellat? 
+            Ducimus repellat minima quis, accusantium alias illo ullam. Asperiores impedit dolores nulla quisquam, similique eaque fuga ea delectus!
+            </p>
+        </center>
+    </body>
+    <script type="text/javascript">
+     function printPage(){
+       
+         var body = document.getElementById('body').innerHTML; // body cka content save keya h 
+         var data = document.getElementById('data').innerHTML; // data (paragraph) ka content save keya
+            document.getElementById('body').innerHTML = data;// swapping ke h 
+            // alert(body);
+            // alert(data);
+            window.print(); // ye function pura web page with buttons etc print krta h
+            document.getElementById('body').innerHTML = body;
+        }
+     
+    </script>
+</html>

@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title> Web Development </title>
+    </head>
+    
+    <body>
+                <!-- History Object
+            The history object contain the URLs visited by the user(within a browser window)  
+            History object ki help se hum url ki history nikal skte h  
+            The history object is part of the window object and is accessed through the window.history property
+            All the major browser supports it
+            History object Methods
+            back()->Loads the previous url in the history list.
+            syntax->window.history.back()
+            forward()->Loads the next url in the history list.
+            syntax->window.history.forward()
+            go()->Load a specific url in the history list.
+            syntax->window.history.go()
+            -->
+        
+        <h1>History of URLs</h1> 
+        <h2> Second Page </h2> 
+        <button onclick="window.history.forward();"> Forward </button>             
+        <button onclick="window.history.back();"> Back </button>             
+        <button onclick="window.history.go(-2);"> go </button>     <!--(-2) mtlb back-->        
+    </body>
+    <script type="text/javascript">
+        var c = window.history.length; // kitne url store h history me 
+        document.getElementsByTagName('h1')[0].innerText = c;
+     </script>
+</html>
