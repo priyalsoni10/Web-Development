@@ -1,0 +1,7 @@
+{% extends "Menu.html" %}
+{% block content %}
+    {% for i in Data %}
+    <h2> {{i.name}} </h2>
+    <p>10 Extra on {{i.price}} </p>
+    {% endfor %}
+{% endblock %}

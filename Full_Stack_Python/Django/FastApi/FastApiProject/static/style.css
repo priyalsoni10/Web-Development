@@ -1,0 +1,167 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #e0f7fa, #e8f5e9); /* soft light */
+  color: #222;
+}
+
+/* HEADING */
+h1 {
+  text-align: center;
+  margin: 30px 0;
+  color: #0f4c5c;
+  font-weight: 600;
+}
+
+/* CONTAINER */
+.container {
+  width: 85%;
+  margin: auto;
+}
+
+/* FORM (GLASS + CYAN BORDER) */
+.form-box {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 40px;
+
+  border: 2px solid rgba(0, 200, 200, 0.3); /* 👈 tumhara color */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* INPUTS */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* ADD BUTTON (YOUR COLOR 🔥) */
+.add-btn {
+  background: linear-gradient(90deg, #2bc0e4, #1cd8d2); /* 👈 same shade */
+  color: white;
+
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  border: none;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  opacity: 0.9;
+}
+
+/* NOTES GRID */
+.notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  min-height: 180px;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* TEXT */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+  flex-grow: 1;
+}
+
+/* BADGE */
+.badge {
+  display: inline-block;
+  width: fit-content;
+  margin-top: 5px;
+}
+
+/* COLORS */
+.important {
+  background: #ffe5e5;
+  color: #d63031;
+}
+
+.normal {
+  background: #eee;
+  color: #555;
+}
+
+/* ACTIONS */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* DELETE */
+.delete {
+  background: #ffe5e5;
+  color: #d63031;
+
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+/* UPDATE (GREEN) */
+.update {
+  background: #e3fcef;
+  color: #00a86b;
+
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* EMPTY TEXT */
+p {
+  text-align: center;
+  margin-top: 20px;
+}

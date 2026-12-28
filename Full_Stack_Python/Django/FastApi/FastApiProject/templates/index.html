@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Notes App</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h1>Notes App</h1>
+
+<div class="container">
+
+  <!-- ADD FORM -->
+  <div class="form-box">
+    <form action="/" method="post">
+      <input type="text" name="title" placeholder="Enter title" required>
+      <textarea name="desc" placeholder="Enter description"></textarea>
+
+      <label>
+        <input type="checkbox" name="important"> Important
+      </label>
+
+      <button class="add-btn">Add Note</button>
+    </form>
+  </div>
+
+  <!-- NO DATA -->
+  {% if newDocs|length == 0 %}
+    <p>No notes available</p>
+  {% endif %}
+
+  <!-- NOTES -->
+  <div class="notes">
+    {% for item in newDocs %}
+    <div class="card">
+
+      <!-- NORMAL VIEW -->
+      <div id="view-{{ item.id }}">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.desc }}</p>
+
+        {% if item.important %}
+          <span class="badge important">Important</span>
+        {% else %}
+          <span class="badge normal">Normal</span>
+        {% endif %}
+
+        <div class="actions">
+          <a href="/delete/{{ item.id }}" class="delete">Delete</a>
+
+          <button onclick="showEdit('{{ item.id }}')" class="update">
+            Update
+          </button>
+        </div>
+      </div>
+
+      <!-- EDIT FORM -->
+      <div id="edit-{{ item.id }}" style="display:none;">
+        <form action="/update/{{ item.id }}" method="post">
+
+          <input type="text" name="title" value="{{ item.title }}" required>
+
+          <input type="text" name="desc" value="{{ item.desc }}">
+
+          <label>
+            <input type="checkbox" name="important"
+            {% if item.important %} checked {% endif %}>
+            Important
+          </label>
+
+          <div class="actions">
+            <button class="update">Save</button>
+
+            <button type="button" onclick="hideEdit('{{ item.id }}')" class="delete">
+              Cancel
+            </button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+    {% endfor %}
+  </div>
+
+</div>
+
+<!-- JS -->
+<script>
+function showEdit(id){
+  document.getElementById("view-" + id).style.display = "none";
+  document.getElementById("edit-" + id).style.display = "block";
+}
+
+function hideEdit(id){
+  document.getElementById("view-" + id).style.display = "block";
+  document.getElementById("edit-" + id).style.display = "none";
+}
+</script>
+
+</body>
+</html>
